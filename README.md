@@ -1,6 +1,6 @@
-# Crypto Futures Fee Tiers, Funding Intervals & Withdrawal Specs
+# Bitunix futures and spot fee tiers, and withdrawal fees (read 21 Nov 2026)
 
-Machine-readable reference dataset (`CSV` and `JSON`) capturing published VIP0–VIP8 futures & spot maker/taker fee brackets, perpetual funding settlement intervals, contract pair leverage specs, and blockchain network withdrawal fees read from public Bitunix documentation and APIs on **21 November 2026**.
+A small `CSV` and `JSON` dataset: Bitunix's VIP0–VIP8 futures and spot maker/taker fees, the max leverage and minimum quantity of 5 futures pairs, and 10 withdrawal fees. All read from public Bitunix documentation and APIs on **21 November 2026**.
 
 > **Disclosure:** This page is created and managed by an independent affiliate and is not an official Bitunix website or communication channel. Crypto futures are high-risk and leveraged: you can lose more than your deposit. 18+ only. Not available in restricted regions.
 
@@ -10,7 +10,7 @@ Machine-readable reference dataset (`CSV` and `JSON`) capturing published VIP0�
 
 - [`data/vip-tier-fee-schedule.csv`](data/vip-tier-fee-schedule.csv) — VIP0 through VIP8 spot & futures maker/taker rates alongside 30-day spot volume, 30-day futures volume, and USDT balance thresholds.
 - [`data/vip-tier-fee-schedule.json`](data/vip-tier-fee-schedule.json) — Same VIP0–VIP8 table with source metadata, read date (`2026-11-21`), and VIP0-to-VIP3 percentage differences (`30%` futures maker, `33%` futures taker, `56%` spot maker, `40%` spot taker).
-- [`data/perp-funding-and-withdrawals.json`](data/perp-funding-and-withdrawals.json) — Snapshot of `807` futures pairs (`200x` down to `20x` leverage breakdown), `944` perpetual funding schedule entries (`532` at `4h`, `399` at `8h`, `11` at `1h`, `2` at `2h`), and published USDT/USDC/BTC/ETH/SOL/XRP withdrawal fees (`0.04 USDT` Aptos, `0.3 USDT` opBNB, `0.5 USDT` BEP-20, `1 USDT` TRC-20/SOL/ARB/Polygon/BASE/AVAX, `2 USDT` ERC-20).
+- [`data/perp-funding-and-withdrawals.json`](data/perp-funding-and-withdrawals.json) — 5 USDT futures pairs with their max leverage and minimum quantity: BTC (`200x`, `0.0001`), ETH (`200x`, `0.003`), SOL (`100x`, `0.1`), XRP (`100x`, `2`) and DOGE (`75x`, `53`). And 10 withdrawal fees, each kept with its minimum withdrawal. The fees: USDT on TRC-20 (`1`), ERC-20 (`2`), BEP-20 (`0.5`) and Solana (`1`); USDC on BEP-20 (`0.5`); BTC (`0.000035`), ETH (`0.00175`), SOL (`0.008`), XRP (`0.2`) and DOGE (`4`) on their own networks. Despite the file name, it holds no funding-rate data.
 
 ---
 
